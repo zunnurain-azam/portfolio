@@ -10,14 +10,13 @@ export default function About() {
         <FadeUp delay={0}>
           <div>
             <p className="text-base text-fg-muted leading-relaxed mb-5">
-              Full Stack Developer based in Pakistan, with hands-on experience in <span className="text-accent-primary">Laravel, CodeIgniter, React.js, PHP, and MySQL</span>. Completed a Backend Developer Internship at Ovex Technologies, building RESTful APIs and scalable backend solutions.
+              Full Stack Developer based in Islamabad with hands-on experience in <span className="text-accent-primary">React, Next.js, TypeScript, Laravel, PHP, and MySQL</span>. I currently build responsive interfaces for blockchain and Web3 products at Ovex Technologies.
             </p>
             <p className="text-base text-fg-muted leading-relaxed mb-5">
-              Currently expanding expertise in the <span className="text-accent-primary">MERN stack</span> (MongoDB, Express.js, React.js, Node.js). Built production-ready applications including a travel booking platform, Excel data extractor, and emergency panic care mobile app.
+              Previously, I developed backend features and full-stack applications at Ovex, including a travel booking platform with an AI-powered RAG chatbot. My work also includes Flutter mobile development and Python-based AI integration.
             </p>
             <p className="text-base text-fg-muted leading-relaxed">
-              I write clean, maintainable code and believe in continuous learning. Passionate about{' '}
-              <em className="text-fg-light">problem-solving</em> and creating solutions that make a difference.
+              I enjoy solving problems and writing clean, maintainable code that creates useful experiences.
             </p>
           </div>
         </FadeUp>

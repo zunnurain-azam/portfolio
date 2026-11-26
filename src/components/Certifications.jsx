@@ -4,7 +4,7 @@ import { CERTIFICATIONS } from '../data/portfolioData'
 export default function Certifications() {
   return (
     <section id="certs" className="py-[120px] px-[5%] max-w-[900px] mx-auto">
-      <SectionHeading label="Credentials" title="Certifications & Training." />
+      <SectionHeading label="Education" title="Where I studied." />
 
       <div className="flex flex-col gap-4">
         {CERTIFICATIONS.map((c, i) => (

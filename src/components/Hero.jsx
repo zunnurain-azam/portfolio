@@ -1,8 +1,8 @@
 import { FadeUp, GlitchText, Typewriter, CountUp, MagneticButton } from './ui'
-import { SOCIAL_LINKS, STATS } from '../data/portfolioData'
-import profilePic from '../assets/img2.png'
+import { EMAIL, SOCIAL_LINKS, STATS } from '../data/portfolioData'
+import profilePic from '../assets/img.png'
 
-const TYPEWRITER_WORDS = ['Laravel apps.', 'React interfaces.', 'RESTful APIs.', 'mobile solutions.', 'clean code.']
+const TYPEWRITER_WORDS = ['React interfaces.', 'Laravel apps.', 'RESTful APIs.', 'mobile solutions.', 'AI integrations.']
 
 export default function Hero() {
   const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
@@ -50,8 +50,7 @@ export default function Hero() {
 
             <FadeUp delay={300}>
               <p className="text-[15px] md:text-[16px] text-fg-muted max-w-[550px] mx-auto md:mx-0 mb-8 leading-relaxed">
-                Full Stack Developer specializing in Laravel, React.js & MERN Stack.
-                Built production-ready applications and RESTful APIs.
+                Full Stack Developer building responsive web applications with React, TypeScript, Laravel, and modern APIs.
               </p>
             </FadeUp>
 
@@ -60,7 +59,7 @@ export default function Hero() {
                 <MagneticButton onClick={() => scrollTo('projects')}>
                   <span className="btn-primary">View Projects →</span>
                 </MagneticButton>
-                <MagneticButton href="mailto:naniali405@gmail.com">
+                <MagneticButton href={`mailto:${EMAIL}`}>
                   <a className="btn-outline">Contact Me</a>
                 </MagneticButton>
                 <MagneticButton href="/Zunnurain_Azam_CV.pdf">

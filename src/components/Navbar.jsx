@@ -1,4 +1,4 @@
-import { useState } from 'react'
+﻿import { useState } from 'react'
 import { NAV_ITEMS, SOCIAL_LINKS } from '../data/portfolioData'
 
 export default function Navbar() {
@@ -10,7 +10,7 @@ export default function Navbar() {
   }
 
   // Get email and social links from portfolioData
-  const emailLink = SOCIAL_LINKS.find(link => link.label === 'Email')?.url || 'mailto:naniali405@gmail.com'
+  const emailLink = SOCIAL_LINKS.find(link => link.label === 'Email')?.url || 'mailto:zunnurainazam888@gmail.com'
   const githubLink = SOCIAL_LINKS.find(link => link.label === 'GitHub')?.url || 'https://github.com/zunnurain-azam'
   const linkedinLink = SOCIAL_LINKS.find(link => link.label === 'LinkedIn')?.url || 'https://linkedin.com/in/zunnurain-azam'
 

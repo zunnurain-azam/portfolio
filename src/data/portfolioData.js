@@ -1,94 +1,49 @@
 export const NAV_ITEMS = ['About', 'Experience', 'Projects', 'Stack', 'Contact']
 
+export const EMAIL = 'zunnurainazam888@gmail.com'
 export const SOCIAL_LINKS = [
-  { label: 'GitHub',   url: 'https://github.com/zunnurain-azam' },
-  { label: 'LinkedIn', url: 'https://linkedin.com/in/zunnurain-azam' },
-  { label: 'Email',    url: 'mailto:naniali405@gmail.com' },
-  { label: 'Phone',    url: 'tel:+923243449544' },
+  { label: 'GitHub', url: 'https://github.com/zunnurain-azam' },
+  { label: 'LinkedIn', url: 'https://linkedin.com/in/zunnurain-azam/' },
+  { label: 'Email', url: `mailto:${EMAIL}` },
+  { label: 'Phone', url: 'tel:+923243449544' },
 ]
 
 export const STATS = [
-  { num: 6,  suffix: '+', label: 'Months Experience' },
-  { num: 6,  suffix: '+', label: 'Projects Shipped' },
-  { num: 2,  suffix: '',  label: 'Companies Worked' },
+  { num: 4, suffix: '', label: 'Featured Projects' },
+  { num: 3, suffix: '', label: 'Professional Roles' },
+  { num: 2, suffix: '', label: 'Web & Mobile' },
 ]
 
 export const ABOUT_CARDS = [
-  { icon: '🚀', title: 'Backend Specialist', desc: 'Built RESTful APIs & web apps using Laravel, CodeIgniter, and PHP.' },
-  { icon: '💻', title: 'Full Stack Dev',     desc: 'Laravel, CodeIgniter, React.js, PHP, MySQL, MERN (learning).' },
-  { icon: '📱', title: 'Mobile Development', desc: 'Flutter & Dart — built emergency panic care app with AI integration.' },
-  { icon: '🎯', title: 'Problem Solver',     desc: 'Passionate about clean code, algorithms, and continuous learning.' },
+  { icon: 'FE', title: 'Frontend Development', desc: 'Responsive interfaces with React, Next.js, and TypeScript.' },
+  { icon: 'BE', title: 'Backend Development', desc: 'Laravel, CodeIgniter, PHP, MySQL, and REST APIs.' },
+  { icon: 'APP', title: 'Mobile Development', desc: 'Flutter and Dart applications for mobile devices.' },
+  { icon: 'AI', title: 'AI Integration', desc: 'RAG chatbots and Python-based AI integration.' },
 ]
 
 export const EXPERIENCE = [
-  {
-    period: 'Jan 2026 — Jun 2026',
-    role: 'Backend Developer Intern',
-    company: 'Ovex Technologies',
-    location: 'Islamabad, Pakistan',
-    badge: 'Completed',
-    desc: 'Built and maintained web applications using Laravel and CodeIgniter frameworks. Developed RESTful APIs and integrated backend functionality with frontend components. Implemented server-side logic and managed MySQL databases for multiple projects.',
-    tags: ['Laravel', 'CodeIgniter', 'PHP', 'MySQL', 'REST APIs', 'Git'],
-  },
-  {
-    period: '2025',
-    role: 'Frontend Intern',
-    company: 'Developers Hub Corporation',
-    location: 'Remote',
-    badge: null,
-    desc: 'Developed a responsive e-commerce website using HTML5 and CSS3. Implemented product listing pages, shopping cart, and checkout UI.',
-    tags: ['HTML5', 'CSS3', 'Responsive Design', 'E-commerce'],
-  },
+  { period: 'Oct 2026 | Present', role: 'Junior Frontend Developer', company: 'Ovex Technologies', location: 'Islamabad, Pakistan', badge: 'Current', desc: 'Develop and maintain responsive interfaces for blockchain and Web3 products using React and TypeScript. Improve themes and responsiveness, resolve frontend bugs, and collaborate with developers and QA.', tags: ['React.js', 'TypeScript', 'Web3', 'Git'] },
+  { period: 'Jan 2026 | Jun 2026', role: 'Web Developer Intern', company: 'Ovex Technologies', location: 'Islamabad, Pakistan', badge: null, desc: 'Built Laravel and CodeIgniter applications and backend features, including REST APIs, server-side logic, and MySQL database functionality.', tags: ['Laravel', 'CodeIgniter', 'PHP', 'MySQL', 'REST APIs'] },
+  { period: 'Online Internship', role: 'Frontend Intern', company: 'Developers Hub Corporation', location: 'Remote', badge: null, desc: 'Developed responsive e-commerce pages using HTML5 and CSS3, including product listings, a shopping cart, and checkout UI.', tags: ['HTML5', 'CSS3', 'Responsive Design'] },
 ]
 
 export const PROJECTS = [
-  {
-    title: 'Journey - Travel Booking Platform',
-    type: 'Laravel Web Application · Internship Project',
-    desc: 'Full-featured travel and trip booking web application using Laravel and Blade templates. Implemented blog management, booking modules, and responsive UI including Login, Registration, Trip Listings, and Booking pages.',
-    tags: ['Laravel', 'PHP', 'Blade', 'MySQL', 'Bootstrap'],
-    links: [
-      { label: 'Source', url: 'https://github.com/zunnurain-azam/journey-travel-booking' },
-    ],
-    featured: true,
-  },
-  {
-    title: 'Excel Data Extractor',
-    type: 'Laravel Web Application · Internship Project',
-    desc: 'Built a Laravel web app that allows users to upload Excel files and automatically extract and display data in structured, dynamic HTML tables. Implemented file upload, Excel parsing (PHP Spreadsheet), validation, and error handling.',
-    tags: ['Laravel', 'PHP', 'PHP Spreadsheet', 'Excel', 'Blade'],
-    links: [{ label: 'Source', url: 'https://github.com/zunnurain-azam/excel-data-extractor' }],
-    featured: false,
-  },
-  {
-    title: 'Panic Care Application',
-    type: 'Flutter Mobile App · Final Year Project',
-    desc: 'Built an emergency panic care app with SOS alerts, real-time location sharing, and emergency contact notifications. Integrated AI for intelligent query handling with MySQL backend. Designed modern UI with smooth navigation.',
-    tags: ['Flutter', 'Dart', 'AI', 'MySQL', 'REST APIs'],
-    links: [{ label: 'Source', url: 'https://github.com/zunnurain-azam/panic-care' }],
-    featured: false,
-  },
-  {
-    title: 'Spotify Clone',
-    type: 'HTML/CSS/JavaScript · Self Project',
-    desc: 'Built a music player UI with play/pause controls, dynamic song list, progress bar, and interactive playlist. Focused on modern UI design and smooth user experience.',
-    tags: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design'],
-    links: [{ label: 'Source', url: 'https://github.com/zunnurain-azam/spotify-clone' }],
-    featured: false,
-  },
+  { title: 'UGC Portfolio Website', type: 'MERN Stack | Client Project | 2026', desc: 'Built a responsive portfolio for a freelance client, with a secure admin dashboard, content management through CRUD operations, REST API integration, and production deployment.', tags: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'REST APIs'], links: [], featured: true },
+  { title: 'ZEZU Products', type: 'React E-commerce | Self Project | 2026', desc: 'Responsive e-commerce frontend with live search, cart management, JWT authentication, glassmorphism, and video backgrounds.', tags: ['React.js', 'Tailwind CSS', 'Vite', 'JWT', 'Cloudinary'], links: [], featured: false },
+  { title: 'Journey | Travel Booking Platform', type: 'Laravel Web Application | Internship Project | 2026', desc: 'Travel booking platform with trip listings, bookings, blogs, an admin dashboard, and an AI-powered RAG travel assistant.', tags: ['Laravel', 'PHP', 'Blade', 'MySQL', 'RAG'], links: [], featured: false },
+  { title: 'Panic Care Application', type: 'Flutter Mobile App | Final Year Project | 2025', desc: 'Emergency care app with SOS alerts, real-time location sharing, emergency contact notifications, and AI-powered query handling.', tags: ['Flutter', 'Dart', 'AI', 'MySQL'], links: [], featured: false },
 ]
 
 export const STACK = [
-  { group: 'Frontend',   items: ['HTML5', 'CSS3', 'JavaScript', 'React.js', 'Bootstrap', 'Tailwind CSS'] },
-  { group: 'Backend',    items: ['Laravel', 'CodeIgniter', 'PHP', 'Node.js (Learning)', 'REST APIs'] },
-  { group: 'Mobile',     items: ['Flutter', 'Dart'] },
-  { group: 'Databases',  items: ['MySQL', 'MongoDB (Learning)'] },
-  { group: 'Languages',  items: ['PHP', 'JavaScript', 'Python', 'SQL', 'Dart'] },
-  { group: 'Tools',      items: ['Git', 'GitHub', 'Postman', 'VS Code'] },
+  { group: 'Frontend', items: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React.js', 'Next.js'] },
+  { group: 'UI Frameworks', items: ['Ant Design', 'Material UI', 'Chakra UI', 'Tailwind CSS', 'Bootstrap'] },
+  { group: 'Backend', items: ['Laravel', 'CodeIgniter', 'PHP', 'Node.js', 'REST APIs'] },
+  { group: 'Mobile & Databases', items: ['Flutter', 'Dart', 'MySQL', 'MongoDB'] },
+  { group: 'AI & Web3', items: ['RAG', 'AI Chatbot Integration', 'Python AI Libraries', 'Blockchain / Web3'] },
+  { group: 'Tools', items: ['Git', 'GitHub', 'Postman', 'Vite'] },
 ]
 
 export const CERTIFICATIONS = [
-  { year: '2025', title: 'Backend Development Internship', org: 'Ovex Technologies', note: 'Completed' },
-  { year: '2025', title: 'Frontend Development', org: 'Developers Hub Corporation', note: 'Online Internship' },
-  { year: '2024', title: 'Bachelor of Computer Science', org: 'International Islamic University Islamabad', note: '2021-2025' },
+  { year: '2021-2025', title: 'Bachelor of Computer Science', org: 'International Islamic University Islamabad', note: null },
+  { year: '2020-2021', title: 'FSc Pre-Engineering', org: 'IMCB', note: null },
 ]

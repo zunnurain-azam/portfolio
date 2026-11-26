@@ -1,5 +1,5 @@
-import { FadeUp, SectionHeading, MagneticButton } from './ui'
-import { SOCIAL_LINKS } from '../data/portfolioData'
+import { FadeUp, SectionHeading } from './ui'
+import { EMAIL, SOCIAL_LINKS } from '../data/portfolioData'
 
 export default function Contact() {
   return (
@@ -9,26 +9,19 @@ export default function Contact() {
 
         <FadeUp delay={0}>
           <p className="text-fg-muted text-base leading-relaxed mb-10">
-            Open to roles, freelance projects, and collaborations. I usually reply within 24 hours.
+            Open to roles, freelance projects, and collaborations. Feel free to get in touch by email.
           </p>
         </FadeUp>
 
         <FadeUp delay={100}>
-          <div className="flex flex-col gap-3.5">
-            <input className="input-field" placeholder="Your Name" />
-            <input className="input-field" placeholder="Your Email" type="email" />
-            <textarea className="input-field" placeholder="Your Message" rows={5} style={{ resize: 'vertical' }} />
-            <MagneticButton>
-              <button className="btn-primary w-full justify-center py-3.5">
-                Send Message →
-              </button>
-            </MagneticButton>
-          </div>
+          <a className="btn-primary inline-flex justify-center py-3.5" href={`mailto:${EMAIL}`}>
+            Send an email
+          </a>
         </FadeUp>
 
         <FadeUp delay={200}>
           <div className="flex gap-6 justify-center mt-10 flex-wrap">
-            {[{ label: 'naniali405@gmail.com', url: 'mailto:naniali405@gmail.com' }, ...SOCIAL_LINKS.slice(0, 2)].map(s => (
+            {[{ label: EMAIL, url: `mailto:${EMAIL}` }, ...SOCIAL_LINKS.slice(0, 2)].map(s => (
               <a
                 key={s.label}
                 href={s.url}
